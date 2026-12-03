@@ -1,3 +1,5 @@
+DEPRECATED - This repository has been archived and is no longer maintained. The code is provided for historical reference and may contain unpatched or unknown vulnerabilities. It should not be used in production systems.
+
 # United States Environmentally-Extended Input-Output (USEEIO) Modeling Framework 
 A modeling framework for creating versions of the [USEEIO](https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models) model for estimating
 potential impacts of goods and services in the US economy. This framework supports the Sustainable Materials Management program at US EPA (www.epa.gov/smm),
